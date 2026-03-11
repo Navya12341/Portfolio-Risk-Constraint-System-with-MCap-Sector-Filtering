@@ -1,4 +1,4 @@
-# FidelFolio Project – Portfolio Constraint Engine
+# Portfolio Risk Constraint System with MCap & Sector Filtering
 
 **Assignment:** FF26A1 – AI-Based Portfolio Strategy Constraint & Explanation Engine
 
