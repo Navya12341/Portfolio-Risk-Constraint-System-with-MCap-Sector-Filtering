@@ -1,0 +1,7 @@
+.DS_Store
+output.csv
+summary.csv
+constraint_log.txt
+__pycache__/
+*.pyc
+.env
